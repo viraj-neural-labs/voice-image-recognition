@@ -57,7 +57,6 @@ def apply_custom_css():
         transform: scale(1.02);
     }
     
-    /* Info box styling */
     .stAlert {
         border-radius: 10px;
     }
